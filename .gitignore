@@ -1,0 +1,25 @@
+# packaging notes, not for publication
+PACKAGING_NOTES.md
+
+# rstan auto_write compiled-model cache
+*.rds
+
+# stanc / rstan C++ output
+*.hpp
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# R session
+.Rhistory
+.RData
+.Rapp.history
+
+# plot output
+*.png
+*.jpg
+*.pdf
+
+# macOS
+.DS_Store
